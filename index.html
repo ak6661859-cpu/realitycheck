@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RealityCheck - Verify Before You Believe</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f5f7fb;
+ color:#172033;
+}
+header{
+ padding:20px;
+ background:#101d35;
+ color:white;
+ font-size:23px;
+ font-weight:bold;
+}
+header span{color:#52d6a0}
+main{
+ max-width:650px;
+ margin:65px auto;
+ padding:20px;
+ text-align:center;
+}
+h1{font-size:36px}
+p{color:#667085;line-height:1.6}
+textarea{
+ width:100%;
+ height:130px;
+ padding:15px;
+ border:1px solid #ccd3df;
+ border-radius:12px;
+ font-size:16px;
+}
+button{
+ background:#1768e5;
+ color:white;
+ border:0;
+ border-radius:10px;
+ padding:15px 25px;
+ font-size:16px;
+ margin-top:15px;
+ width:100%;
+}
+#result{
+ margin-top:20px;
+ padding:15px;
+ background:white;
+ border-radius:12px;
+ display:none;
+}
+footer{margin-top:60px;color:#8992a3;font-size:13px}
+</style>
+</head>
+<body>
+<header>Reality<span>Check</span></header>
+<main>
+<h1>Don't Believe Everything.</h1>
+<p>Verify news, claims and information with evidence.</p>
+<textarea id="claim" placeholder="Paste a news story or claim here..."></textarea>
+<button onclick="checkClaim()">Check Reality</button>
+<div id="result"></div>
+<footer>RealityCheck © 2026 | Verify Before You Believe</footer>
+</main>
+<script>
+function checkClaim(){
+ const claim=document.getElementById('claim').value.trim();
+ const result=document.getElementById('result');
+ result.style.display='block';
+ result.textContent=claim
+ ? 'Demo version: AI fact-checking is not connected yet. No verdict has been made.'
+ : 'Please enter something to check.';
+}
+</script>
+</body>
+</html>
